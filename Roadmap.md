@@ -1,4 +1,4 @@
-Feature wishlist for Cifonauta database. If you have additional ideas please use our [feedback form](/feedback/)!
+Feature wishlist for Cifonauta database.
 
 ## API development
 
