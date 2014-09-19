@@ -7,7 +7,3 @@ Database is accessible with a structured url, but to really allow content integr
 ## Mobile version
 
 Implement responsive design for mobile browsing.
-
-## Integration, norms and semantic web
-
-Padronize information to follow linked data protocols (eg, [LSID](http://en.wikipedia.org/wiki/LSID)).
