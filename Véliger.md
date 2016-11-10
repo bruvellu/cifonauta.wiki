@@ -1,0 +1,3 @@
+[Véliger metadata editor](https://github.com/nelas/veliger) was developed in [Python](http://www.python.org/) with a [Qt](http://qt.nokia.com/) user interface. You can add/edit metadata from photos and videos, including geolocation (via GoogleMaps) and related bibliographic references (via MendeleyAPI). Below is a recent screenshot of the program interface:
+
+![Véliger - Editor de Metadados](http://cifonauta.cebimar.usp.br/static/img/veliger2011_thumb.jpg)
