@@ -1,11 +1,6 @@
 This image database is built from metadata embedded in photo and video files. [Metadata](http://en.wikipedia.org/wiki/Metadata) are information stored into a file about the file itself. In this case we store information about the species, stage of life, habitat, etc... of the organism shown or even geolocation data and the city where the photo was taken.
 
-Metadata is written to files with an editor, a desktop app developed for this project and named **Véliger**. The files are read by a robot, called **Cifonauta**, that extracts metadata information and upload or update images on this website.
-
-## Véliger
-
-**Véliger** metadata editor was developed in [Python](http://www.python.org/) with a [Qt](http://qt.nokia.com/) user interface. You can add/edit metadata from photos and videos, including geolocation (via GoogleMaps) and related bibliographic references (via MendeleyAPI). Below is a recent screenshot of the program interface:  
-![Véliger - Editor de Metadados](http://cifonauta.cebimar.usp.br/static/img/veliger2011_thumb.jpg)
+Metadata is written to files with an editor, a desktop app developed for this project and named [[Véliger]]. The files are read by a robot, called **Cifonauta**, that extracts metadata information and upload or update images on this website.
 
 ## Cifonauta
 
